@@ -1,0 +1,11 @@
+services:
+  yolo-people-counter:
+    build: .
+    ports:
+      - "8051:8051"
+    volumes:
+      - yolo_models:/root/.config/Ultralytics
+    restart: unless-stopped
+
+volumes:
+  yolo_models:
